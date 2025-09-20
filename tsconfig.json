@@ -7,6 +7,10 @@
     "noEmit": true,
     "skipLibCheck": true,
     "strict": true,
-    "verbatimModuleSyntax": true
+    "verbatimModuleSyntax": true,
+    "lib": ["dom", "dom.iterable", "es2020"],
+    "paths": {
+      "@/*": ["./src/*"]
+    }
   }
 }
