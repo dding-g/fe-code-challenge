@@ -8,10 +8,13 @@ type Props = {
 export function Form({ className, onSubmit, children }: Props) {
   return (
     <form
-      className={cn('flex flex-col gap-2', className)}
+      className={cn('flex flex-col gap-4', className)}
       onSubmit={(e) => {
         e.preventDefault();
-        onSubmit(e.target);
+        const form = e.currentTarget as HTMLFormElement;
+        const formData = new FormData(form);
+        const entries = Object.fromEntries(formData.entries());
+        onSubmit(entries);
       }}
     >
       {children}

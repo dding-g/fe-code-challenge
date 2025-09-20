@@ -122,5 +122,5 @@
 body,
 html,
 #root {
-  @apply w-full h-full;
+  @apply w-full h-full relative;
 }
